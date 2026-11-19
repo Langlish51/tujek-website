@@ -1,111 +1,93 @@
 {
-  "updated": "2026-11-12",
+  "updated": "2026-11-19",
   "articles": [
     {
-      "title": "Dayforce unveils its agentic HCM platform with human oversight requirements built in",
-      "url": "https://hrexecutive.com/dayforce-unveils-its-agentic-hcm-platform-with-human-oversight-requirements-built-in/",
+      "title": "Workday Rising EMEA – Workday acquires Honeydew for semantic consistency, strengthens EU Sovereign Cloud",
+      "url": "https://diginomica.com/workday-rising-emea-acquires-honeydew-eu-sovereign-cloud",
+      "source": "diginomica",
+      "date": "2026-11-18",
+      "summary": {
+        "en": [
+          "At Workday Rising EMEA in Barcelona, Workday said it is acquiring Honeydew, a semantic-layer specialist backed by Snowflake Ventures, to keep metrics and business definitions consistent as more AI agents query HR and finance data across Workday Data Cloud.",
+          "The company also announced new safeguards for Workday EU Sovereign Cloud, extending the EU-resident offering it launched a year earlier at the same event, aimed at giving European customers more control over where agentic-AI processing and data actually sit.",
+          "So what: for Workday programme leads in regulated or EU-exposed organisations, this is a signal to revisit two things in parallel — whether your data model is consistent enough for agents to trust, and whether your sovereignty requirements are met by the strengthened EU Cloud terms, before expanding agent rollout."
+        ],
+        "fr": [
+          "Lors de Workday Rising EMEA à Barcelone, Workday a annoncé l'acquisition de Honeydew, un spécialiste de la couche sémantique soutenu par Snowflake Ventures, afin de garantir la cohérence des indicateurs et des définitions métier à mesure que davantage d'agents IA interrogent les données RH et finance via Workday Data Cloud.",
+          "L'éditeur a également annoncé de nouvelles garanties pour Workday EU Sovereign Cloud, renforçant l'offre à résidence européenne lancée un an plus tôt lors du même événement, afin de donner aux clients européens plus de contrôle sur la localisation réelle du traitement et des données de l'IA agentique.",
+          "Point pratique : pour les responsables de programmes Workday dans des organisations réglementées ou exposées aux exigences européennes, c'est l'occasion de revoir deux points en parallèle — la cohérence du modèle de données pour que les agents puissent s'y fier, et la conformité aux nouvelles conditions de souveraineté — avant d'élargir le déploiement d'agents."
+        ]
+      }
+    },
+    {
+      "title": "92% of companies using AI agents kept or added staff",
+      "url": "https://hrexecutive.com/92-of-companies-using-ai-agents-kept-or-added-staff/",
       "source": "HR Executive",
+      "date": "2026-11-16",
+      "summary": {
+        "en": [
+          "A new survey covered by HR Executive found that 92% of companies already using AI agents kept their headcount steady or added staff, pushing back on the narrative that agent deployment automatically means job cuts.",
+          "The finding sits in tension with separate 2026 research showing many large companies that cut staff alongside AI investment saw no better financial returns than those that didn't, suggesting headcount strategy is a choice rather than an automatic consequence of adopting agents.",
+          "So what: for SuccessFactors or Workday programme owners building the workforce-planning case for agentic AI, this is useful ammunition to decouple \"deploy AI agents\" from \"cut headcount\" in the business case, and to focus the pitch on redeployment and productivity instead."
+        ],
+        "fr": [
+          "Une nouvelle enquête relayée par HR Executive montre que 92 % des entreprises utilisant déjà des agents IA ont maintenu leurs effectifs ou en ont recruté davantage, contredisant l'idée selon laquelle le déploiement d'agents entraînerait automatiquement des suppressions de postes.",
+          "Ce constat contraste avec d'autres études 2026 montrant que de nombreuses grandes entreprises ayant réduit leurs effectifs en parallèle d'investissements en IA n'ont pas obtenu de meilleurs résultats financiers que celles qui ne l'ont pas fait, ce qui suggère que la stratégie d'effectifs relève d'un choix et non d'une conséquence automatique de l'adoption des agents.",
+          "Point pratique : pour les responsables de programmes SuccessFactors ou Workday qui construisent l'argumentaire de planification des effectifs pour l'IA agentique, c'est un argument utile pour dissocier « déployer des agents IA » et « réduire les effectifs », et pour orienter le discours vers le redéploiement et la productivité."
+        ]
+      }
+    },
+    {
+      "title": "Dayforce Discover – shaking off FOMU and placing big bets",
+      "url": "https://diginomica.com/dayforce-discover-shaking-fomu-and-placing-big-bets",
+      "source": "diginomica",
+      "date": "2026-11-11",
+      "summary": {
+        "en": [
+          "Analyst Rebecca Wettemann argues Dayforce is moving beyond bolting AI features onto existing HCM modules, betting on fixed AI pricing so customers aren't exposed to rising token costs as agents take more reasoning steps to resolve a task.",
+          "The piece cites diginomica's own data that only 28% of HR leaders trust what their HR AI tells them about their workforce, and frames Dayforce's ambition to be the governance and permissions \"control layer\" even when another vendor's assistant handles the interaction.",
+          "So what: the trust gap and the fixed-cost pricing argument are both worth raising in your own SuccessFactors or Workday AI business case — push incumbent and challenger vendors alike on how they price agent reasoning and how they'll earn trust in AI-generated workforce answers."
+        ],
+        "fr": [
+          "L'analyste Rebecca Wettemann estime que Dayforce dépasse la simple greffe de fonctionnalités IA sur ses modules HCM existants, en misant sur une tarification IA fixe pour éviter que les clients ne subissent la hausse des coûts liée aux « tokens » lorsque les agents multiplient les étapes de raisonnement pour résoudre une tâche.",
+          "L'article cite des données propres à diginomica selon lesquelles seuls 28 % des responsables RH font confiance aux réponses de leur IA RH sur leurs effectifs, et décrit l'ambition de Dayforce de devenir la « couche de contrôle » de gouvernance et de droits d'accès, même lorsqu'un assistant d'un autre éditeur gère l'interaction.",
+          "Point pratique : l'écart de confiance et l'argument du prix fixe méritent tous deux d'être posés dans votre propre dossier IA SuccessFactors ou Workday — demandez aux éditeurs historiques comme aux challengers comment ils tarifent le raisonnement des agents et comment ils comptent gagner la confiance dans les réponses RH générées par IA."
+        ]
+      }
+    },
+    {
+      "title": "AI, automation and customer engagement reshape global talent demand",
+      "url": "https://www.wtwco.com/en-us/news/2026/11/ai-automation-and-customer-engagement-reshape-global-talent-demand",
+      "source": "WTW",
       "date": "2026-11-02",
       "summary": {
         "en": [
-          "At its Discover conference, Dayforce unveiled an \"Agentic HCM Platform\" that unifies HR, pay, time, talent, planning and analytics with native AI, distinguishing between Dayforce Co-Pilot (an assistant that answers questions) and AI Agents (which pursue a goal independently while a human stays in the approval loop).",
-          "Dayforce frames governance — approvals, visibility and role-based oversight — as a built-in requirement rather than an add-on, and pairs the platform with a \"Dayforce Deploy\" implementation offering that combines tooling with human implementation expertise.",
-          "So what: it's another large HCM vendor making \"human-in-the-loop by design\" its headline AI pitch rather than autonomy for its own sake — a useful reference point when writing governance requirements into a SuccessFactors or Workday agentic-AI business case, since buyers are increasingly expected to ask for this by default."
+          "WTW's Q3 2026 Talent Intelligence Report, based on job postings from over 1,500 organisations worldwide, finds Customer Service Representative and Software Engineer top the list of most in-demand roles globally, with technology, product and data roles making up half of the top 20.",
+          "Workflow automation and data storytelling are emerging as sought-after skills in every region covered, even as automation absorbs more routine work — WTW argues employers still need people who build relationships and turn insight into commercial value.",
+          "So what: this shift toward workflow-automation and data skills is a concrete input for refreshing the skills taxonomy inside your SuccessFactors or Workday talent-intelligence module, rather than relying on last year's job-architecture assumptions."
         ],
         "fr": [
-          "Lors de sa conférence Discover, Dayforce a présenté une « plateforme HCM agentique » qui unifie RH, paie, temps, talent, planification et analytique avec une IA native, en distinguant Dayforce Co-Pilot (un assistant qui répond aux questions) des Agents IA (qui poursuivent un objectif de façon autonome tout en laissant un humain dans la boucle de validation).",
-          "Dayforce présente la gouvernance — approbations, visibilité et supervision par rôle — comme une exigence intégrée dès la conception plutôt qu'une option, et associe la plateforme à une offre d'implémentation « Dayforce Deploy » combinant outillage et expertise humaine de mise en œuvre.",
-          "Point pratique : c'est un éditeur HCM majeur de plus qui fait de « l'humain dans la boucle par conception » son argument IA principal plutôt que l'autonomie pour elle-même — un point de repère utile pour formuler les exigences de gouvernance dans un dossier d'investissement IA agentique SuccessFactors ou Workday, les acheteurs étant désormais censés l'exiger par défaut."
+          "Le rapport Talent Intelligence T3 2026 de WTW, fondé sur les offres d'emploi de plus de 1 500 organisations dans le monde, montre que les postes de chargé de service client et d'ingénieur logiciel arrivent en tête des métiers les plus demandés, les métiers de la technologie, du produit et de la donnée représentant la moitié du top 20.",
+          "L'automatisation des flux de travail et le « data storytelling » s'imposent comme des compétences recherchées dans toutes les régions couvertes, même si l'automatisation absorbe une part croissante des tâches routinières — WTW souligne que les employeurs ont toujours besoin de profils capables de construire des relations et de transformer l'analyse en valeur commerciale.",
+          "Point pratique : cette bascule vers les compétences d'automatisation des flux et de données est une donnée concrète pour actualiser la taxonomie de compétences de votre module talent intelligence SuccessFactors ou Workday, plutôt que de s'appuyer sur les hypothèses d'architecture des emplois de l'année précédente."
         ]
       }
     },
     {
-      "title": "Oracle launches Claw-powered HR apps for Fusion Cloud",
-      "url": "https://itbrief.co.uk/story/oracle-launches-claw-powered-hr-apps-for-fusion-cloud",
-      "source": "IT Brief UK",
+      "title": "SAP wants Joule to run business workflows, not just answer questions",
+      "url": "https://www.cio.com/article/4240684/sap-wants-joule-to-run-business-workflows-not-just-answer-questions.html",
+      "source": "CIO.com",
       "date": "2026-10-29",
       "summary": {
         "en": [
-          "Oracle unveiled a set of agentic HR applications for Fusion Cloud HCM built on \"Fusion Claw,\" a runtime it describes as designed for governed, outcome-driven agentic execution rather than open-ended automation — covering workforce planning, recruiting, compensation and payroll.",
-          "The apps are designed with human oversight and approval steps built in by default, and sit within Oracle's broader push (25 Claw-powered apps across ERP, HCM, SCM and CX by late October) to standardise how agents are governed across its whole Fusion suite, not just HR.",
-          "So what: for organisations benchmarking SuccessFactors or Workday against Oracle HCM, the \"governed execution\" framing is now table stakes across all three vendors — the practical differentiator to probe in RFPs is how configurable each vendor's approval and oversight controls really are at the process-step level, not just the marketing claim that oversight exists."
+          "Following SAP TechEd, CIO.com reports SAP is pushing its Joule assistant toward \"Joule Work\" — an orchestration layer meant to understand context, make decisions and execute multistep workflows across SAP and non-SAP systems, not just answer questions.",
+          "New interoperability protocols (Model Context Protocol, Agent2Agent) and governance controls are meant to let third-party agents collaborate with Joule across business workflows, including HR, without each vendor rebuilding integration and oversight from scratch.",
+          "So what: as Joule moves from chatbot to workflow executor inside SuccessFactors-adjacent processes, programme owners should push partners for specifics on which SuccessFactors workflows get Joule Work orchestration first, and what governance controls apply before enabling multistep autonomy."
         ],
         "fr": [
-          "Oracle a présenté une série d'applications RH agentiques pour Fusion Cloud HCM construites sur « Fusion Claw », un environnement d'exécution qu'il décrit comme conçu pour une exécution agentique gouvernée et orientée résultats plutôt qu'une automatisation ouverte — couvrant la planification des effectifs, le recrutement, la rémunération et la paie.",
-          "Ces applications intègrent par défaut des étapes de supervision humaine et d'approbation, et s'inscrivent dans une démarche plus large d'Oracle (25 applications propulsées par Claw sur l'ERP, le HCM, le SCM et le CX fin octobre) visant à standardiser la gouvernance des agents sur l'ensemble de sa suite Fusion, pas seulement en RH.",
-          "Point pratique : pour les organisations qui comparent SuccessFactors ou Workday à Oracle HCM, l'argument de « l'exécution gouvernée » est désormais un standard chez les trois éditeurs — le vrai critère de différenciation à creuser en appel d'offres est le niveau réel de configurabilité des contrôles d'approbation et de supervision à chaque étape de processus, au-delà du discours marketing."
-        ]
-      }
-    },
-    {
-      "title": "CodeSignal's New Agentic Skills Intelligence Validates Employee Skills From the Work They Actually Do",
-      "url": "https://codesignal.com/newsroom/press-releases/codesignals-new-agentic-skills-intelligence-validates-employee-skills-from-the-work-they-actually-do",
-      "source": "CodeSignal",
-      "date": "2026-10-28",
-      "summary": {
-        "en": [
-          "CodeSignal launched general availability of \"Agentic Skills Intelligence,\" a platform that validates employee skills from the work people actually do rather than from self-reported ratings or static assessments, then pairs that validated picture with AI-driven development recommendations.",
-          "It's built to plug into systems organisations already run — talent and HR platforms, productivity tools and learning systems — rather than becoming a new standalone skills database to maintain.",
-          "So what: as SuccessFactors and Workday both push their own skills-intelligence and agent layers, this is a reminder that third-party \"evidence-based\" skills data is becoming a competitive alternative to self-rated skills profiles inside the core HCM — worth testing against your platform's native skills module before committing further investment there."
-        ],
-        "fr": [
-          "CodeSignal a lancé la disponibilité générale de « Agentic Skills Intelligence », une plateforme qui valide les compétences des collaborateurs à partir du travail réellement effectué plutôt que de notations auto-déclarées ou d'évaluations statiques, puis associe cette image validée à des recommandations de développement pilotées par l'IA.",
-          "Elle est conçue pour s'intégrer aux systèmes déjà utilisés par les organisations — plateformes talent et RH, outils de productivité et systèmes de formation — plutôt que de devenir une nouvelle base de données de compétences autonome à maintenir.",
-          "Point pratique : alors que SuccessFactors et Workday développent chacun leurs propres couches de skills intelligence et d'agents, cette annonce rappelle que des données de compétences « fondées sur la preuve » venant d'éditeurs tiers deviennent une alternative concurrentielle aux profils auto-déclarés du cœur HCM — à tester face au module de compétences natif de votre plateforme avant d'investir davantage dans celui-ci."
-        ]
-      }
-    },
-    {
-      "title": "MentorcliQ Acquires Neobrain to Pair Skills With Mentoring",
-      "url": "https://www.beri.net/article/mentorcliq-neobrain-acquisition-skills-intelligence-talent-marketplace-hr-agents-customer-continuity",
-      "source": "Beri.net",
-      "date": "2026-10-23",
-      "summary": {
-        "en": [
-          "US mentoring-platform vendor MentorcliQ acquired Paris-based AI skills-intelligence company Neobrain, combining Neobrain's skills ontology and internal talent marketplace with MentorcliQ's mentoring and community tools; financial terms weren't disclosed.",
-          "Neobrain brings scale (over one million employees served across 80 countries) and a European AI-skills pedigree to a US vendor better known for mentoring software, continuing 2026's wave of consolidation around skills data.",
-          "So what: this is another sign that skills intelligence and talent marketplaces are being bundled into adjacent HR categories, here mentoring, rather than staying standalone — large organisations running SuccessFactors or Workday alongside a point skills tool should watch for similar consolidation affecting their own vendors' roadmaps and support continuity."
-        ],
-        "fr": [
-          "L'éditeur américain de plateformes de mentorat MentorcliQ a acquis la société parisienne d'IA pour les compétences Neobrain, combinant l'ontologie de compétences et le marketplace de talents internes de Neobrain avec les outils de mentorat et de communautés de MentorcliQ ; les conditions financières n'ont pas été divulguées.",
-          "Neobrain apporte une envergure internationale (plus d'un million de collaborateurs servis dans 80 pays) et une expertise européenne en IA des compétences à un éditeur américain plus connu pour ses logiciels de mentorat, dans la continuité de la vague de consolidation de 2026 autour des données de compétences.",
-          "Point pratique : ce rachat confirme que la skills intelligence et les marketplaces de talents sont de plus en plus intégrées à des catégories RH adjacentes, ici le mentorat, plutôt que de rester autonomes — les grandes organisations utilisant SuccessFactors ou Workday en complément d'un outil de compétences spécialisé doivent surveiller des consolidations similaires chez leurs propres fournisseurs, qui pourraient affecter feuille de route et support."
-        ]
-      }
-    },
-    {
-      "title": "Workday goes headless; CIOs must lay the groundwork",
-      "url": "https://www.informationweek.com/software-services/workday-goes-headless-cios-must-lay-the-groundwork",
-      "source": "InformationWeek",
-      "date": "2026-10-16",
-      "summary": {
-        "en": [
-          "Workday's Trusted Agent Platform is now \"headless,\" giving customers direct API access to HR and finance data so they can build and run their own AI agents rather than being confined to Workday's own interface, per Workday Rising announcements analysed by InformationWeek.",
-          "The analysis stresses this shifts real responsibility onto CIOs: the underlying Zero-Copy Data In layer depends on data quality and governance in systems the customer controls, such as Snowflake, and someone has to own API access, permissions and process governance for every agent built on top.",
-          "So what: for Workday programme leads, headless access is an opportunity to build custom HR agents, but it also means the data-governance and security groundwork — not just the HRIS configuration — becomes the gating factor for how fast and how safely agentic use cases can go live."
-        ],
-        "fr": [
-          "La plateforme Trusted Agent de Workday devient « headless » : elle donne aux clients un accès direct par API aux données RH et finance, leur permettant de créer et d'exécuter leurs propres agents IA plutôt que de se limiter à l'interface Workday, selon l'analyse d'InformationWeek sur les annonces de Workday Rising.",
-          "L'article souligne que cette évolution transfère une responsabilité réelle aux DSI : la couche sous-jacente « Zero-Copy Data In » dépend de la qualité et de la gouvernance des données dans des systèmes contrôlés par le client, comme Snowflake, et quelqu'un doit piloter l'accès API, les droits et la gouvernance des processus pour chaque agent construit par-dessus.",
-          "Point pratique : pour les responsables de programmes Workday, cet accès headless est une opportunité de créer des agents RH sur mesure, mais il signifie aussi que le travail de gouvernance des données et de sécurité — et non la seule configuration du SIRH — devient le facteur limitant pour la vitesse et la sécurité de mise en production des cas d'usage agentiques."
-        ]
-      }
-    },
-    {
-      "title": "SAP advances its autonomous AI agenda with yet more Joule Assistants and agents",
-      "url": "https://www.cio.com/article/4231331/sap-advances-its-autonomous-ai-agenda-with-yet-more-joule-assistants-and-agents.html",
-      "source": "CIO.com",
-      "date": "2026-10-07",
-      "summary": {
-        "en": [
-          "At SAP Connect, SAP extended its \"Autonomous HCM\" push with new Joule Assistants and agents for SuccessFactors, following up on its Sapphire 2026 announcements, with the scope now covering payroll runs, recruiting and onboarding coordination, and workforce and organisational planning.",
-          "SAP is positioning these as agents that act end-to-end rather than just answer questions — for example a Payroll Assistant that flags issues and suggests fixes before a run completes, alongside organisational-modelling tools that let teams simulate structural changes.",
-          "So what: SuccessFactors programme owners should treat this as a widening agent footprint to govern — each new assistant needs a role-based permission review and a change-management plan before it reaches end users, not just a feature to switch on."
-        ],
-        "fr": [
-          "Lors de SAP Connect, SAP a élargi sa stratégie « Autonomous HCM » avec de nouveaux assistants et agents Joule pour SuccessFactors, dans la continuité des annonces de Sapphire 2026, couvrant désormais la paie, la coordination du recrutement et de l'intégration, ainsi que la planification des effectifs et organisationnelle.",
-          "SAP positionne ces agents comme capables d'agir de bout en bout plutôt que de simplement répondre à des questions — par exemple un assistant Paie qui signale les anomalies avant la clôture d'un cycle, accompagné d'outils de modélisation organisationnelle permettant de simuler des changements de structure.",
-          "Point pratique : les responsables de programmes SuccessFactors doivent considérer cette extension comme un périmètre d'agents à gouverner — chaque nouvel assistant nécessite une revue des droits d'accès par rôle et un plan de gestion du changement avant sa mise à disposition des utilisateurs."
+          "Après SAP TechEd, CIO.com rapporte que SAP pousse son assistant Joule vers « Joule Work », une couche d'orchestration censée comprendre le contexte, prendre des décisions et exécuter des flux de travail multi-étapes à travers les systèmes SAP et non-SAP, au-delà de la simple réponse aux questions.",
+          "De nouveaux protocoles d'interopérabilité (Model Context Protocol, Agent2Agent) et des contrôles de gouvernance doivent permettre à des agents tiers de collaborer avec Joule sur des flux métier, y compris RH, sans que chaque éditeur ne doive reconstruire intégration et supervision à partir de zéro.",
+          "Point pratique : alors que Joule passe du simple chatbot à l'exécution de flux de travail dans les processus proches de SuccessFactors, les responsables de programme doivent demander aux partenaires quels flux SuccessFactors bénéficieront en premier de l'orchestration Joule Work, et quels contrôles de gouvernance s'appliquent avant d'activer l'autonomie multi-étapes."
         ]
       }
     }
