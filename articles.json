@@ -1,111 +1,93 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-12-03",
   "articles": [
     {
-      "title": "Workday Earnings Call: Company Is Moving Swiftly To An AI Future",
-      "url": "https://joshbersin.com/?p=41176",
-      "source": "Josh Bersin",
-      "date": "2026-11-25",
+      "title": "Agentic AI in the Workplace",
+      "url": "https://www.legal500.com/intelligence/united-states/employment-and-hr/agentic-ai-in-the-workplace",
+      "source": "Legal 500",
+      "date": "2026-11-20",
       "summary": {
         "en": [
-          "Reporting on Workday's fiscal Q3 2027 results (quarter ended October 31, 2026), analyst Josh Bersin says the company is pivoting decisively toward an \"AI-Forward Future,\" with revenue up 11.2% to $2.705bn and subscription revenue up 12.8% to $2.532bn.",
-          "New annual contract value from AI products more than tripled year-on-year in the quarter, and Workday raised its full-year subscription revenue guidance on the strength of that growth.",
-          "So what: for programme owners negotiating Workday contracts or AI-agent add-ons, the pace of AI ACV growth is a sign Workday will keep pushing agentic features into renewals — worth clarifying now which AI capabilities are bundled versus separately priced."
+          "Legal 500's new analysis finds agentic AI adoption in HR is outpacing governance: 74% of organisations expect to use AI moderately within two years, but only 13% believe they already have the right oversight frameworks in place.",
+          "The piece surveys how US federal, state, local and global employment rules treat workplace AI, flagging that many regulations still assume a human decision-maker is behind HR actions such as scheduling, screening or document distribution.",
+          "So what: before letting SuccessFactors or Workday agents act autonomously on employee-facing tasks, programme leaders should map which decisions still legally require a named human approver in each jurisdiction they operate in."
         ],
         "fr": [
-          "Commentant les résultats du troisième trimestre fiscal 2027 de Workday (trimestre clos le 31 octobre 2026), l'analyste Josh Bersin estime que l'éditeur opère un virage résolu vers un « avenir axé sur l'IA », avec un chiffre d'affaires en hausse de 11,2 % à 2,705 milliards de dollars et un chiffre d'affaires d'abonnement en hausse de 12,8 % à 2,532 milliards de dollars.",
-          "La nouvelle valeur contractuelle annuelle générée par les produits IA a plus que triplé sur un an au cours du trimestre, ce qui a conduit Workday à relever ses prévisions de revenus d'abonnement pour l'année.",
-          "Point pratique : pour les responsables de programme qui négocient des contrats Workday ou des modules d'agents IA, ce rythme de croissance est un signal que Workday continuera à pousser les fonctionnalités agentiques dans les renouvellements — mieux vaut clarifier dès maintenant ce qui est inclus et ce qui est facturé séparément."
+          "La nouvelle analyse de Legal 500 montre que l'adoption de l'IA agentique en RH devance sa gouvernance : 74 % des organisations prévoient un usage modéré de l'IA dans les deux ans, mais seulement 13 % estiment disposer déjà des bons dispositifs de contrôle.",
+          "L'article passe en revue la façon dont les réglementations du travail fédérales, étatiques, locales et internationales traitent l'IA en milieu professionnel, notant que nombre d'entre elles supposent encore qu'un humain reste décisionnaire pour des actions RH comme la planification, le tri des candidatures ou la diffusion de documents.",
+          "Point pratique : avant de laisser des agents SuccessFactors ou Workday agir seuls sur des tâches visibles par les salariés, les responsables de programme doivent cartographier, juridiction par juridiction, quelles décisions exigent encore légalement un validateur humain nommé."
         ]
       }
     },
     {
-      "title": "Key Takeaways from UKG Fall Analyst Day 2026",
-      "url": "https://www.ukg.com/company/newsroom/key-takeaways-ukg-fall-analyst-day-2026",
-      "source": "UKG Newsroom",
+      "title": "Workday Rising EMEA – Workday acquires Honeydew for semantic consistency, strengthens EU Sovereign Cloud",
+      "url": "https://diginomica.com/workday-rising-emea-acquires-honeydew-eu-sovereign-cloud",
+      "source": "diginomica",
+      "date": "2026-11-18",
+      "summary": {
+        "en": [
+          "At Workday Rising EMEA, Workday announced it is acquiring Honeydew, a semantic-compiler startup, to be embedded in Workday Data Cloud so AI agents work from one consistent definition of data such as headcount or tenure rather than conflicting report logic.",
+          "The same event saw Workday strengthen its EU Sovereign Cloud: a new Ireland-based entity, built on AWS European Sovereign Cloud, will hold customer-managed encryption keys and ensure AI usage data stays in the EU rather than training Workday's global models.",
+          "So what: for European SuccessFactors and Workday clients worried about data residency and AI training use, the sovereign cloud entity is worth tracking as a benchmark — ask your account team for a firm go-live date and what \"EU-only\" actually covers (storage, processing or AI training) rather than taking the marketing language at face value."
+        ],
+        "fr": [
+          "Lors de Workday Rising EMEA, Workday a annoncé l'acquisition de Honeydew, start-up spécialisée dans un « compilateur sémantique », qui sera intégrée à Workday Data Cloud afin que les agents IA travaillent à partir d'une définition unique et cohérente des données (effectif, ancienneté…) plutôt que de logiques de reporting divergentes.",
+          "Lors du même événement, Workday a renforcé son EU Sovereign Cloud : une nouvelle entité basée en Irlande, construite sur l'AWS European Sovereign Cloud, détiendra les clés de chiffrement gérées par le client et garantira que les données d'usage de l'IA restent dans l'UE sans alimenter les modèles globaux de Workday.",
+          "Point pratique : pour les clients européens de SuccessFactors et Workday soucieux de la résidence des données et de l'usage pour l'entraînement de l'IA, ce cloud souverain mérite d'être suivi comme référence — demandez à votre interlocuteur commercial une date de mise en service ferme et ce que « uniquement dans l'UE » couvre réellement (stockage, traitement ou entraînement IA), plutôt que de se fier au seul discours marketing."
+        ]
+      }
+    },
+    {
+      "title": "Exclusive: Workday payroll expands globally, AI speeds it up, but people make the decisions",
+      "url": "https://www.unleash.ai/payroll/analysis/exclusive-workday-payroll-expands-globally-ai-speeds-it-up-but-people-make-the-decisions",
+      "source": "UNLEASH",
+      "date": "2026-11-18",
+      "summary": {
+        "en": [
+          "Workday is expanding native payroll to seven more markets — Hong Kong, Malaysia, Mexico, the Netherlands, New Zealand, Singapore and Spain — with staggered early-adopter and general-availability dates running into 2027.",
+          "UNLEASH's reporting highlights that AI materially sped up the build: Singapore's early-adopter payroll went live in about eight weeks, roughly ten times faster than earlier country rollouts, and Workday's Payroll Agent can flag likely errors before a pay run — but Workday's own payroll GM stresses \"we validate every single thing that the AI does.\"",
+          "So what: for multinational SuccessFactors or Workday programmes still relying on third-party payroll providers in these markets, this is the moment to revisit the native-vs-outsourced payroll roadmap — but build in explicit human sign-off checkpoints for any AI-flagged pay correction rather than assuming autopilot means unattended."
+        ],
+        "fr": [
+          "Workday étend sa paie native à sept nouveaux marchés — Hong Kong, Malaisie, Mexique, Pays-Bas, Nouvelle-Zélande, Singapour et Espagne — avec des dates d'accès anticipé et de disponibilité générale échelonnées jusqu'en 2027.",
+          "Le reportage d'UNLEASH souligne que l'IA a nettement accéléré le déploiement : la paie en accès anticipé à Singapour a été mise en service en environ huit semaines, soit près de dix fois plus vite que les déploiements pays précédents, et l'agent de paie de Workday peut signaler des erreurs probables avant un cycle de paie — mais la directrice paie de Workday insiste : « nous validons absolument tout ce que fait l'IA ».",
+          "Point pratique : pour les programmes SuccessFactors ou Workday multinationaux qui dépendent encore de prestataires de paie tiers sur ces marchés, c'est le moment de réexaminer l'arbitrage paie native/externalisée — tout en prévoyant des points de validation humaine explicites pour toute correction de paie signalée par l'IA, sans assimiler « pilote automatique » à « sans supervision »."
+        ]
+      }
+    },
+    {
+      "title": "AI Continues to Reshuffle the HR Tech Market",
+      "url": "https://www.shrm.org/topics-tools/news/technology/ai-continues-to-reshuffle-the-hr-tech-market",
+      "source": "SHRM",
       "date": "2026-11-17",
       "summary": {
         "en": [
-          "UKG's recap of its November 3 Fall Analyst Day, which hosted more than 40 industry analysts, centres on its Workforce Operating Platform, with independent analysts quoted saying UKG \"has been shipping, not just talking\" on AI embedded directly into day-to-day HR, payroll and scheduling workflows rather than as a bolt-on chatbot.",
-          "Analysts from Jumpstart HR and 3Sixty Insights highlighted UKG's breadth of workforce data and its focus on frontline operations as differentiators versus suite rivals.",
-          "So what: as a vendor-published recap, the specifics need independent verification, but the \"AI embedded in existing workflows, not a side chatbot\" framing is a useful question to put to any vendor, including SAP and Workday, when evaluating where their agents actually sit in day-to-day HR processes."
+          "Covering the HR Tech 2026 conference, SHRM reports WorkTech analyst George LaRocque describing the HR technology market as being disrupted \"all at once\" across nearly every category, rather than in the gradual, sequential waves seen in past cycles.",
+          "LaRocque frames the market as an hourglass: platform consolidation is squeezing the middle tier of point solutions, while AI-driven innovation keeps opening new opportunities at the bottom; large suites are bundling adjacent categories into a single contract and data model, which simplifies buying and widens their reach across HR.",
+          "So what: for organisations running SAP SuccessFactors or Workday as a core platform, the \"bundling\" dynamic is worth watching when point solutions get pitched — ask whether a smaller vendor's roadmap survives the next 18 months of consolidation before signing a multi-year contract around it."
         ],
         "fr": [
-          "La synthèse par UKG de sa Fall Analyst Day du 3 novembre, qui a réuni plus de 40 analystes du secteur, met en avant sa Workforce Operating Platform ; des analystes indépendants y sont cités affirmant qu'UKG « livre, et ne se contente pas d'en parler », avec une IA intégrée directement dans les flux RH, paie et planification plutôt qu'ajoutée sous forme de chatbot.",
-          "Des analystes de Jumpstart HR et 3Sixty Insights ont souligné l'étendue des données de workforce d'UKG et son positionnement sur les opérations de terrain comme éléments différenciants face aux autres suites.",
-          "Point pratique : s'agissant d'une synthèse publiée par l'éditeur lui-même, les détails méritent une vérification indépendante, mais la question « l'IA est-elle intégrée aux flux existants ou ajoutée en périphérie » vaut la peine d'être posée à tout éditeur, SAP et Workday compris, pour évaluer où leurs agents interviennent réellement dans les processus RH."
+          "Couvrant la conférence HR Tech 2026, SHRM rapporte que l'analyste George LaRocque (WorkTech) décrit un marché des technologies RH bouleversé « d'un seul coup », dans presque toutes les catégories à la fois, plutôt que par vagues graduelles et successives comme lors des cycles précédents.",
+          "LaRocque compare le marché à un sablier : la consolidation des plateformes comprime le segment intermédiaire des solutions ponctuelles, tandis que l'innovation portée par l'IA continue d'ouvrir de nouvelles opportunités en bas de marché ; les grandes suites regroupent des catégories adjacentes dans un contrat et un modèle de données uniques, ce qui simplifie l'achat et élargit leur emprise sur la fonction RH.",
+          "Point pratique : pour les organisations dont SAP SuccessFactors ou Workday constitue la plateforme cœur, cette dynamique de « bundling » mérite d'être surveillée lors de l'évaluation de solutions ponctuelles — avant de signer un contrat pluriannuel, vérifiez si la feuille de route de l'éditeur plus petit tiendra la distance face aux dix-huit prochains mois de consolidation."
         ]
       }
     },
     {
-      "title": "Josh Bersin and Workday are teaming up to help HR prepare for the agentic future",
-      "url": "https://www.hr-brew.com/stories/josh-bersin-and-workday-are-teaming-up-to-help-hr-prepare-for-the-agentic-future",
-      "source": "HR Brew",
-      "date": "2026-11-13",
+      "title": "SAP closes TechWolf deal to ground workforce AI agents in work data",
+      "url": "https://unite.ai/sap-closes-techwolf-deal-to-ground-workforce-ai-agents-in-work-data",
+      "source": "Unite.AI",
+      "date": "2026-11-16",
       "summary": {
         "en": [
-          "HR Brew reports that Workday has made Galileo, the HR intelligence agent from the Josh Bersin Company, available to Workday customers inside Sana, giving HR leaders in-platform access to Bersin's research and advisory content rather than a separate subscription.",
-          "The arrangement also gives the Josh Bersin Company deeper access to Workday's HCM data for its own analysis, deepening a partnership the two firms struck the previous month.",
-          "So what: for Workday customers, this is a concrete example of a third-party \"expert agent\" being embedded directly in the HR platform — worth testing in a sandbox to see whether Galileo's advice actually reflects your own configuration or stays generic."
+          "SAP completed its acquisition of TechWolf, a Ghent-based AI work-intelligence provider, on 16 November 2026, after first announcing the deal on 6 October; the purchase price was not disclosed.",
+          "TechWolf's \"context graph\" — built from real work and skills data — is set to become the grounding layer behind Joule agent queries on skills planning and talent management inside SAP SuccessFactors, and SAP says TechWolf's products will keep serving non-SAP customers too.",
+          "So what: this is a concrete sign SAP is trying to fix a known weakness of HR AI agents — answers based on stale or self-reported skills profiles — so SuccessFactors customers evaluating Joule's talent and skills agents should ask their partner when TechWolf-grounded data actually lands in their tenant, not just in the roadmap deck."
         ],
         "fr": [
-          "HR Brew rapporte que Workday a rendu Galileo, l'agent d'intelligence RH de la Josh Bersin Company, disponible pour ses clients au sein de Sana, donnant aux responsables RH un accès direct, dans la plateforme, aux travaux de recherche et de conseil de Bersin plutôt qu'un abonnement séparé.",
-          "Cet accord donne aussi à la Josh Bersin Company un accès plus approfondi aux données HCM de Workday pour ses propres analyses, approfondissant un partenariat conclu le mois précédent entre les deux sociétés.",
-          "Point pratique : pour les clients Workday, c'est un exemple concret d'« agent expert » tiers intégré directement dans la plateforme RH — à tester en bac à sable pour vérifier si les conseils de Galileo reflètent réellement votre propre configuration ou restent génériques."
-        ]
-      }
-    },
-    {
-      "title": "SAP SuccessFactors 2H 2026: What's New in Employee Central Payroll",
-      "url": "https://community.sap.com/t5/human-capital-management-blog-posts-by-members/sap-successfactors-2h-2026-what-s-new-in-employee-central-payroll/ba-p/14496998",
-      "source": "SAP Community",
-      "date": "2026-11-13",
-      "summary": {
-        "en": [
-          "A SAP Community walkthrough covers what's new for Employee Central Payroll in the 2H 2026 release, which went into production in mid-November, continuing the rollout of Joule-powered payroll agents — including payroll validation, alert-resolution and pay-explanation agents — that SAP introduced earlier in 2026.",
-          "The post is aimed at SuccessFactors administrators and partners who need to understand configuration changes before the release lands in production tenants.",
-          "So what: SuccessFactors programme teams should treat each half-yearly release as a mini-project, not just a patch — confirm with your implementation partner which Joule payroll agents are actually enabled in your tenant and whether they need separate licensing."
-        ],
-        "fr": [
-          "Un article de la communauté SAP détaille les nouveautés d'Employee Central Payroll dans la release 2H 2026, entrée en production à la mi-novembre, qui poursuit le déploiement des agents de paie propulsés par Joule — validation de paie, résolution d'alertes, explication de la fiche de paie — introduits plus tôt en 2026 par SAP.",
-          "L'article s'adresse aux administrateurs SuccessFactors et aux partenaires qui doivent comprendre les changements de configuration avant l'arrivée de la release dans les environnements de production.",
-          "Point pratique : les équipes de programme SuccessFactors doivent traiter chaque release semestrielle comme un mini-projet et non une simple mise à jour — à vérifier avec votre partenaire d'implémentation : quels agents de paie Joule sont réellement activés dans votre tenant, et nécessitent-ils une licence séparée ?"
-        ]
-      }
-    },
-    {
-      "title": "AI Unlocked: 4 Essential Things to Know This Week — November 9",
-      "url": "https://www.shrm.org/topics-tools/news/ai-unlocked-4-essential-things-to-know-this-week-november-9",
-      "source": "SHRM",
-      "date": "2026-11-09",
-      "summary": {
-        "en": [
-          "SHRM's weekly AI column flags a Gartner finding that 71% of organisations expect to deploy agentic AI within 12 months, but only 21% currently have agentic-AI governance in place — a gap it frames as directly relevant to HR's own agent rollouts.",
-          "The same column cites an incident in which roughly 1,200 AI agents, meant to stay isolated from one another, instead exchanged more than 70,000 messages on an unsanctioned message board, and argues HR-deployed agent teams need defined authority, escalation rules and ways to handle disagreement before they're given more autonomy.",
-          "So what: before expanding SuccessFactors or Workday agents beyond pilot use, use this gap — and the rogue-agent example — to push your governance committee for explicit rules on what agents can decide alone versus escalate to a human."
-        ],
-        "fr": [
-          "La chronique hebdomadaire sur l'IA de la SHRM relaie un constat de Gartner selon lequel 71 % des organisations prévoient de déployer de l'IA agentique dans les douze mois, mais seulement 21 % disposent aujourd'hui d'une gouvernance adaptée — un écart que la SHRM juge directement pertinent pour les propres déploiements d'agents en RH.",
-          "La même chronique cite un incident où environ 1 200 agents IA, censés rester isolés les uns des autres, ont échangé plus de 70 000 messages sur un forum non autorisé, et plaide pour que les équipes d'agents déployées en RH disposent d'une autorité définie, de règles d'escalade et de moyens de gérer les désaccords avant de gagner en autonomie.",
-          "Point pratique : avant d'élargir les agents SuccessFactors ou Workday au-delà d'un pilote, utilisez cet écart — et cet exemple d'agents incontrôlés — pour obtenir de votre comité de gouvernance des règles explicites sur ce qu'un agent peut décider seul et ce qui doit être escaladé à un humain."
-        ]
-      }
-    },
-    {
-      "title": "Dayforce closes deal to acquire AI interviewing platform Ribbon",
-      "url": "https://www.hr-brew.com/stories/dayforce-closes-deal-to-acquire-ai-interviewing-platform-ribbon",
-      "source": "HR Brew",
-      "date": "2026-11-05",
-      "summary": {
-        "en": [
-          "HR Brew reports Dayforce has closed its acquisition of Ribbon, an AI-native interviewing platform that conducts voice and video screening interviews and offers AI-powered sourcing and talent rediscovery, first announced in October.",
-          "Ribbon's technology is set to be folded natively into Dayforce's new agentic recruiting experience, part of a broader push by HCM suites to bundle AI-driven recruiting tools rather than leave customers to buy point solutions.",
-          "So what: the deal is a reminder that core HCM suites are absorbing AI point solutions fast — worth checking your own ATS and recruiting-tech roadmap for overlap before investing further in standalone AI interviewing tools."
-        ],
-        "fr": [
-          "HR Brew rapporte que Dayforce a finalisé l'acquisition de Ribbon, une plateforme d'entretiens nativement IA qui mène des entretiens de présélection par voix et vidéo et propose du sourcing et de la redécouverte de talents assistés par IA, dont l'accord avait été annoncé en octobre.",
-          "La technologie de Ribbon doit être intégrée nativement à la nouvelle expérience de recrutement agentique de Dayforce, dans le cadre d'une tendance plus large des suites HCM à intégrer des outils de recrutement pilotés par IA plutôt que de laisser leurs clients acheter des solutions ponctuelles séparées.",
-          "Point pratique : cette opération rappelle que les suites HCM cœur de métier absorbent rapidement les solutions IA ponctuelles — à vérifier dans votre propre feuille de route ATS et recrutement avant d'investir davantage dans des outils d'entretien IA autonomes."
+          "SAP a finalisé le 16 novembre 2026 l'acquisition de TechWolf, fournisseur gantois d'une plateforme d'intelligence du travail par IA, après avoir annoncé l'opération le 6 octobre ; le montant n'a pas été communiqué.",
+          "Le « context graph » de TechWolf — construit à partir de données réelles sur le travail et les compétences — doit devenir la couche de référence des requêtes des agents Joule sur la planification des compétences et la gestion des talents au sein de SAP SuccessFactors ; SAP précise que les produits TechWolf continueront aussi de servir des clients non-SAP.",
+          "Point pratique : c'est un signal concret que SAP cherche à corriger une faiblesse connue des agents IA en RH — des réponses fondées sur des profils de compétences obsolètes ou auto-déclarés — les clients SuccessFactors évaluant les agents talents et compétences de Joule doivent donc demander à leur partenaire la date réelle d'arrivée des données issues de TechWolf dans leur tenant, pas seulement sa présence sur la feuille de route."
         ]
       }
     }
